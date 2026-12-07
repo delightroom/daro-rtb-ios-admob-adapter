@@ -6,10 +6,10 @@ let package = Package(
     products: [.library(name: "DaroBidAdMobAdapter", targets: ["DaroBidAdMobAdapter", "DaroBidAdMobDependencies"])],
     dependencies: [
         .package(url: "https://github.com/delightroom/daro-rtb-ios-sdk.git", exact: "26.11.2000"),
-        .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.0.0")
+        .package(url: "https://github.com/googleads/swift-package-manager-google-mobile-ads.git", exact: "13.3.0")
     ],
     targets: [
-        .binaryTarget(name: "DaroBidAdMobAdapter", url: "https://github.com/delightroom/daro-rtb-ios-admob-adapter/releases/download/2.0.6/DaroBidAdMobAdapter-2.0.6.zip", checksum: "0247314be0b5319f01b03cb35d931f984e7b1db174ffd2072dea1a0b69172797"),
+        .binaryTarget(name: "DaroBidAdMobAdapter", url: "https://github.com/delightroom/daro-rtb-ios-admob-adapter/releases/download/2.0.7-rc.1/DaroBidAdMobAdapter-2.0.7-rc.1.zip", checksum: "e3e7dea30dbefce3591ca262e645db76eaef09841f55c4a2b3b11c522cb39731"),
         .target(name: "DaroBidAdMobDependencies", dependencies: [
             "DaroBidAdMobAdapter",
             .product(name: "DaroBid", package: "daro-rtb-ios-sdk"),
